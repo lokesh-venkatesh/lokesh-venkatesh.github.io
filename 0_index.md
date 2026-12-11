@@ -8,7 +8,6 @@ Helu there! My name's Lokesh (them/him/hers) and this is my personal website. Th
 The [about]({{ "/about" | relative_url }}) page contains some details about my academic interests, as well as my bio and some backstory to my (unusual? read as `confused`) trajectory through college. [Projects]({{ "/projects" | relative_url }}) includes more details about stuff I've worked on in the recent past. 
 [Resources]({{ "/resources" | relative_url }}) contains a likely vast amount of things I've learnt, found useful and collected over the years, whether out of personal curiosity or since it is directly relevant for an aspiring academic, a few useful articles whether self-written or linked, or just to satisfy my needs as a potential AuDHD-er/kleptomaniac. Finally, [goofy]({{ "/goofy" | relative_url }}) contains art, larps, unsolicited advice, and just about anything I can cook up to glaze and feel good about myself (if you are a potential boss, please look through at your own risk :3). 
 
-If you wanna reach out to 
 
 <p align="center">
   <a href="https://www.linkedin.com/in/venkatesh-lokesh" target="_blank" rel="noopener noreferrer">
