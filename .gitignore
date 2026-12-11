@@ -24,3 +24,9 @@ Thumbs.db
 # Local env files
 .env
 .env.local
+
+# Scraps local notes
+.scraps/
+
+# Help
+files/help.md
