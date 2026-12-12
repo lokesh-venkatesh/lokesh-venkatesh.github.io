@@ -1,6 +1,6 @@
 ---
 layout: page
-title: goofy
+title: Goofy
 permalink: /goofy/
 ---
 

@@ -1,11 +1,24 @@
 ---
 layout: page
-title: projects
+title: Projects
 permalink: /projects/
 ---
 
-Under construction! :3
+### **Pattern Formation on Discrete Growing Domains -- modelling intercalation in trichome patterning dynamics**
 
+Lorem ipsum
+
+---
+
+### **Interpreting Latent Variables inferred from actimetry time series data using Variational Autoencoders**
+
+Lorem ipsum
+
+---
+
+### **A study of the evolution of the mitochondrial genome using motif distributions**
+
+Lorem ipsum
 
 ---
 
